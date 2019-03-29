@@ -1,4 +1,4 @@
-## Retrospectiva da Sprint 1
+## Retrospectiva
 
 ### Pontos negativos
 - Pouco engajamento com o git
