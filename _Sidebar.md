@@ -1,2 +1,2 @@
 - [Home](https://github.com/radar-pi/relatorios/wiki)
-- Retrospectivas e Planejamentos(https://github.com/radar-pi/relatorios/wiki/Retrospectivas-e-Planejamentos)
+- [Retrospectivas e Planejamentos](https://github.com/radar-pi/relatorios/wiki/Retrospectivas-e-Planejamentos)
